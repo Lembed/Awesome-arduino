@@ -237,6 +237,7 @@ A curated list of awesome Arduino hardware, libraries and projects
 * [dueboot](https://github.com/jensnockert/dueboot) - Rust on the Arduino Due
 * [Arduino-Designer](https://github.com/mbats/arduino) - Graphic Arduino designer based on Eclipse
 * [XOD](https://xod.io/) - Open source visual programming language and IDE
+* [Gokino](https://gokino.dev/en) - Browser-based Arduino and ESP32 IDE with cloud compilation, 536-part circuit simulation, and direct Chrome WebSerial USB flashing
 
 ## Tutorials
 
